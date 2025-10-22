@@ -681,6 +681,7 @@ namespace App\Models {
      * @property mixed $reseller_id
      * @property string|null $email
      * @property bool $is_active
+     * @property string|null $expiry_date
      * @property string|null $phone_number
      * @property mixed $password_enc
      * @property string|null $userphone
@@ -712,6 +713,7 @@ namespace App\Models {
      * @method static \Illuminate\Database\Eloquent\Builder<Customer>|Customer whereUserphone($value)
      * @method static \Illuminate\Database\Eloquent\Builder<Customer>|Customer wherePasswordEnc($value)
      * @method static \Illuminate\Database\Eloquent\Builder<Customer>|Customer wherePhoneNumber($value)
+     * @method static \Illuminate\Database\Eloquent\Builder<Customer>|Customer whereExpiryDate($value)
      * @method static \Illuminate\Database\Eloquent\Builder<Customer>|Customer whereIsActive($value)
      * @method static \Illuminate\Database\Eloquent\Builder<Customer>|Customer whereEmail($value)
      * @method static \Illuminate\Database\Eloquent\Builder<Customer>|Customer whereResellerId($value)

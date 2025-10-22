@@ -122,6 +122,8 @@ Route::prefix('admin')->group(function () {
             Route::get('industry', [IndustryController::class, 'index'])->name('industry.index');
 
             Route::get('google-analytics', [GoogleAnalyticsController::class, 'index'])->name('google-analytics.index');
+
+            Route::post('/google-analytics/filter', [GoogleAnalyticsController::class, 'filter'])->name('google-analytics.filter');
         });
 
 
